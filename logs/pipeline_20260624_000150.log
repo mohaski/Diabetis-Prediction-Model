@@ -1,0 +1,317 @@
+2026-06-24 00:58:49,939 | INFO | Loading data from: data/raw/diabetes.csv
+2026-06-24 00:58:50,086 | INFO | Data loaded. Shape: (768, 9)
+2026-06-24 00:58:50,098 | INFO | Class distribution:
+Outcome
+0    500
+1    268
+Name: count, dtype: int64
+2026-06-24 00:58:50,101 | INFO | Class balance: 34.9% diabetic
+2026-06-24 00:58:51,762 | INFO | EDA plot saved: reports/eda_raw.png
+2026-06-24 00:58:51,800 | INFO |   Glucose: 5 zeros → NaN (0.7% of column)
+2026-06-24 00:58:51,803 | INFO |   BloodPressure: 35 zeros → NaN (4.6% of column)
+2026-06-24 00:58:51,808 | INFO |   SkinThickness: 227 zeros → NaN (29.6% of column)
+2026-06-24 00:58:51,812 | INFO |   Insulin: 374 zeros → NaN (48.7% of column)
+2026-06-24 00:58:51,816 | INFO |   BMI: 11 zeros → NaN (1.4% of column)
+2026-06-24 00:58:51,938 | INFO | KNN imputer fitted. Missing values remaining: 0
+2026-06-24 00:58:52,011 | INFO |   Pregnancies: 4 values capped at [-6.50, 13.50]
+2026-06-24 00:58:52,019 | INFO |   Glucose: 5 values capped at [37.12, 202.12]
+2026-06-24 00:58:52,026 | INFO |   BloodPressure: 45 values capped at [35.00, 107.00]
+2026-06-24 00:58:52,033 | INFO |   SkinThickness: 1 values capped at [-48.00, 80.00]
+2026-06-24 00:58:52,039 | INFO |   Insulin: 34 values capped at [-190.88, 318.12]
+2026-06-24 00:58:52,047 | INFO |   BMI: 19 values capped at [13.35, 50.55]
+2026-06-24 00:58:52,052 | INFO |   DiabetesPedigreeFunction: 29 values capped at [-0.33, 1.20]
+2026-06-24 00:58:52,063 | INFO |   Age: 9 values capped at [-1.50, 66.50]
+2026-06-24 00:58:52,136 | INFO | Features engineered. New shape: (768, 12)
+2026-06-24 00:58:52,191 | INFO | Split complete:
+2026-06-24 00:58:52,193 | INFO |   Train:      (614, 11) | Diabetic: 34.9%
+2026-06-24 00:58:52,196 | INFO |   Validation: (77, 11)  | Diabetic: 35.1%
+2026-06-24 00:58:52,198 | INFO |   Test:       (77, 11)  | Diabetic: 35.1%
+2026-06-24 00:58:52,271 | INFO | RobustScaler applied (Logistic Regression pipeline only).
+2026-06-24 00:58:52,466 | INFO | Mutual Information scores (training data):
+2026-06-24 00:58:52,467 | INFO |   Glucose                        0.1228
+2026-06-24 00:58:52,469 | INFO |   BMI_Age_Risk                   0.1051
+2026-06-24 00:58:52,471 | INFO |   BMI                            0.0927
+2026-06-24 00:58:52,472 | INFO |   High_Glucose_Flag              0.0709
+2026-06-24 00:58:52,476 | INFO |   Insulin                        0.0608
+2026-06-24 00:58:52,480 | INFO |   Age                            0.0565
+2026-06-24 00:58:52,481 | INFO |   Glucose_Insulin_Ratio          0.0526
+2026-06-24 00:58:52,482 | INFO |   Pregnancies                    0.0278
+2026-06-24 00:58:52,484 | INFO |   DiabetesPedigreeFunction       0.0115
+2026-06-24 00:58:52,486 | INFO |   BloodPressure                  0.0000
+2026-06-24 00:58:52,488 | INFO |   SkinThickness                  0.0000
+2026-06-24 00:58:52,491 | INFO | Selected 8 features: ['Glucose', 'BMI_Age_Risk', 'BMI', 'High_Glucose_Flag', 'Insulin', 'Age', 'Glucose_Insulin_Ratio', 'Pregnancies']
+2026-06-24 00:58:52,960 | INFO | Feature selection plot saved: reports/feature_selection_mi.png
+2026-06-24 00:58:54,778 | INFO | Post-processing EDA saved: reports/eda_processed.png
+2026-06-24 00:58:54,825 | INFO | ======================================================================
+2026-06-24 00:58:54,827 | INFO | PIMA DIABETES PREPROCESSING PIPELINE — START
+2026-06-24 00:58:54,830 | INFO | ======================================================================
+2026-06-24 00:58:54,832 | INFO | Loading data from: data/raw/diabetes.csv
+2026-06-24 00:58:54,845 | INFO | Data loaded. Shape: (768, 9)
+2026-06-24 00:58:54,847 | INFO | Class distribution:
+Outcome
+0    500
+1    268
+Name: count, dtype: int64
+2026-06-24 00:58:54,850 | INFO | Class balance: 34.9% diabetic
+2026-06-24 00:58:56,353 | INFO | EDA plot saved: reports/eda_raw.png
+2026-06-24 00:58:56,354 | INFO | Step 3: Replacing clinical zeros...
+2026-06-24 00:58:56,357 | INFO |   Glucose: 5 zeros → NaN (0.7% of column)
+2026-06-24 00:58:56,360 | INFO |   BloodPressure: 35 zeros → NaN (4.6% of column)
+2026-06-24 00:58:56,363 | INFO |   SkinThickness: 227 zeros → NaN (29.6% of column)
+2026-06-24 00:58:56,365 | INFO |   Insulin: 374 zeros → NaN (48.7% of column)
+2026-06-24 00:58:56,368 | INFO |   BMI: 11 zeros → NaN (1.4% of column)
+2026-06-24 00:58:56,376 | INFO | Step 4: KNN imputation (pre-split, justified by 49% Insulin missingness)...
+2026-06-24 00:58:56,451 | INFO | KNN imputer fitted. Missing values remaining: 0
+2026-06-24 00:58:56,453 | INFO | Step 5: Winsorizing outliers...
+2026-06-24 00:58:56,476 | INFO |   Pregnancies: 4 values capped at [-6.50, 13.50]
+2026-06-24 00:58:56,482 | INFO |   BloodPressure: 14 values capped at [40.00, 104.00]
+2026-06-24 00:58:56,486 | INFO |   SkinThickness: 6 values capped at [5.00, 53.00]
+2026-06-24 00:58:56,491 | INFO |   Insulin: 33 values capped at [-65.00, 343.00]
+2026-06-24 00:58:56,497 | INFO |   BMI: 8 values capped at [13.85, 50.25]
+2026-06-24 00:58:56,503 | INFO |   DiabetesPedigreeFunction: 29 values capped at [-0.33, 1.20]
+2026-06-24 00:58:56,507 | INFO |   Age: 9 values capped at [-1.50, 66.50]
+2026-06-24 00:58:56,508 | INFO | Step 6: Engineering domain features...
+2026-06-24 00:58:56,514 | INFO | Features engineered. New shape: (768, 11)
+2026-06-24 00:58:56,515 | INFO | Step 7: Stratified 80/10/10 split...
+2026-06-24 00:58:56,526 | INFO | Split complete:
+2026-06-24 00:58:56,527 | INFO |   Train:      (614, 11) | Diabetic: 34.9%
+2026-06-24 00:58:56,529 | INFO |   Validation: (77, 11)  | Diabetic: 35.1%
+2026-06-24 00:58:56,530 | INFO |   Test:       (77, 11)  | Diabetic: 35.1%
+2026-06-24 00:58:56,532 | INFO | Step 8: Mutual information feature selection...
+2026-06-24 00:58:56,603 | INFO | Mutual Information scores (training data):
+2026-06-24 00:58:56,604 | INFO |   Glucose                        0.1302
+2026-06-24 00:58:56,605 | INFO |   Insulin                        0.1164
+2026-06-24 00:58:56,607 | INFO |   BMI_Age_Risk                   0.1031
+2026-06-24 00:58:56,608 | INFO |   BMI                            0.0949
+2026-06-24 00:58:56,610 | INFO |   High_Glucose_Flag              0.0709
+2026-06-24 00:58:56,611 | INFO |   Glucose_Insulin_Ratio          0.0621
+2026-06-24 00:58:56,615 | INFO |   Age                            0.0621
+2026-06-24 00:58:56,616 | INFO |   Pregnancies                    0.0285
+2026-06-24 00:58:56,618 | INFO |   SkinThickness                  0.0183
+2026-06-24 00:58:56,619 | INFO |   DiabetesPedigreeFunction       0.0161
+2026-06-24 00:58:56,620 | INFO |   BloodPressure                  0.0000
+2026-06-24 00:58:56,622 | INFO | Selected 8 features: ['Glucose', 'Insulin', 'BMI_Age_Risk', 'BMI', 'High_Glucose_Flag', 'Glucose_Insulin_Ratio', 'Age', 'Pregnancies']
+2026-06-24 00:58:57,142 | INFO | Feature selection plot saved: reports/feature_selection_mi.png
+2026-06-24 00:58:57,145 | INFO | Step 9: RobustScaler for Logistic Regression pipeline...
+2026-06-24 00:58:57,166 | INFO | RobustScaler applied (Logistic Regression pipeline only).
+2026-06-24 00:58:57,167 | INFO | Step 9: Decision Tree pipeline — scaling skipped (mathematically irrelevant for trees).
+2026-06-24 00:58:57,168 | INFO | Step 10: Post-processing EDA...
+2026-06-24 00:58:58,197 | INFO | Post-processing EDA saved: reports/eda_processed.png
+2026-06-24 00:58:58,229 | INFO | ======================================================================
+2026-06-24 00:58:58,230 | INFO | PIPELINE COMPLETE
+2026-06-24 00:58:58,231 | INFO |   Features selected: ['Glucose', 'Insulin', 'BMI_Age_Risk', 'BMI', 'High_Glucose_Flag', 'Glucose_Insulin_Ratio', 'Age', 'Pregnancies']
+2026-06-24 00:58:58,233 | INFO |   Train size: 614 | Val: 77 | Test: 77
+2026-06-24 00:58:58,236 | INFO | ======================================================================
+2026-06-24 10:05:21,388 | INFO | RobustScaler applied (Logistic Regression pipeline only).
+2026-06-24 10:05:21,723 | INFO | ======================================================================
+2026-06-24 10:05:21,726 | INFO | PIMA DIABETES PREPROCESSING PIPELINE — START
+2026-06-24 10:05:21,733 | INFO | ======================================================================
+2026-06-24 10:05:21,739 | INFO | Loading data from: data/raw/diabetes.csv
+2026-06-24 10:05:21,875 | INFO | Data loaded. Shape: (768, 9)
+2026-06-24 10:05:21,888 | INFO | Class distribution:
+Outcome
+0    500
+1    268
+Name: count, dtype: int64
+2026-06-24 10:05:21,892 | INFO | Class balance: 34.9% diabetic
+2026-06-24 10:05:25,978 | INFO | EDA plot saved: reports/eda_raw.png
+2026-06-24 10:05:25,981 | INFO | Step 3: Replacing clinical zeros...
+2026-06-24 10:05:25,986 | INFO |   Glucose: 5 zeros → NaN (0.7% of column)
+2026-06-24 10:05:25,990 | INFO |   BloodPressure: 35 zeros → NaN (4.6% of column)
+2026-06-24 10:05:25,997 | INFO |   SkinThickness: 227 zeros → NaN (29.6% of column)
+2026-06-24 10:05:26,001 | INFO |   Insulin: 374 zeros → NaN (48.7% of column)
+2026-06-24 10:05:26,005 | INFO |   BMI: 11 zeros → NaN (1.4% of column)
+2026-06-24 10:05:26,016 | INFO | Step 4: KNN imputation (pre-split, justified by 49% Insulin missingness)...
+2026-06-24 10:05:26,138 | INFO | KNN imputer fitted. Missing values remaining: 0
+2026-06-24 10:05:26,139 | INFO | Step 5: Winsorizing outliers...
+2026-06-24 10:05:26,198 | INFO |   Pregnancies: 4 values capped at [-6.50, 13.50]
+2026-06-24 10:05:26,211 | INFO |   BloodPressure: 14 values capped at [40.00, 104.00]
+2026-06-24 10:05:26,221 | INFO |   SkinThickness: 6 values capped at [5.00, 53.00]
+2026-06-24 10:05:26,231 | INFO |   Insulin: 33 values capped at [-65.00, 343.00]
+2026-06-24 10:05:26,239 | INFO |   BMI: 8 values capped at [13.85, 50.25]
+2026-06-24 10:05:26,253 | INFO |   DiabetesPedigreeFunction: 29 values capped at [-0.33, 1.20]
+2026-06-24 10:05:26,263 | INFO |   Age: 9 values capped at [-1.50, 66.50]
+2026-06-24 10:05:26,268 | INFO | Step 6: Engineering domain features...
+2026-06-24 10:05:26,282 | INFO | Features engineered. New shape: (768, 11)
+2026-06-24 10:05:26,286 | INFO | Step 7: Stratified 80/10/10 split...
+2026-06-24 10:05:26,328 | INFO | Split complete:
+2026-06-24 10:05:26,330 | INFO |   Train:      (614, 11) | Diabetic: 34.9%
+2026-06-24 10:05:26,334 | INFO |   Validation: (77, 11)  | Diabetic: 35.1%
+2026-06-24 10:05:26,341 | INFO |   Test:       (77, 11)  | Diabetic: 35.1%
+2026-06-24 10:05:26,342 | INFO | Step 8: Mutual information feature selection...
+2026-06-24 10:05:26,516 | INFO | Mutual Information scores (training data):
+2026-06-24 10:05:26,518 | INFO |   Glucose                        0.1302
+2026-06-24 10:05:26,519 | INFO |   Insulin                        0.1164
+2026-06-24 10:05:26,521 | INFO |   BMI_Age_Risk                   0.1031
+2026-06-24 10:05:26,522 | INFO |   BMI                            0.0949
+2026-06-24 10:05:26,524 | INFO |   High_Glucose_Flag              0.0709
+2026-06-24 10:05:26,525 | INFO |   Glucose_Insulin_Ratio          0.0621
+2026-06-24 10:05:26,527 | INFO |   Age                            0.0621
+2026-06-24 10:05:26,530 | INFO |   Pregnancies                    0.0285
+2026-06-24 10:05:26,536 | INFO |   SkinThickness                  0.0183
+2026-06-24 10:05:26,537 | INFO |   DiabetesPedigreeFunction       0.0161
+2026-06-24 10:05:26,539 | INFO |   BloodPressure                  0.0000
+2026-06-24 10:05:26,540 | INFO | Selected 8 features: ['Glucose', 'Insulin', 'BMI_Age_Risk', 'BMI', 'High_Glucose_Flag', 'Glucose_Insulin_Ratio', 'Age', 'Pregnancies']
+2026-06-24 10:05:27,889 | INFO | Feature selection plot saved: reports/feature_selection_mi.png
+2026-06-24 10:05:27,903 | INFO | Step 9: RobustScaler for Logistic Regression pipeline...
+2026-06-24 10:05:27,958 | INFO | RobustScaler applied (Logistic Regression pipeline only).
+2026-06-24 10:05:27,966 | INFO | Step 9: Decision Tree pipeline — scaling skipped (mathematically irrelevant for trees).
+2026-06-24 10:05:27,969 | INFO | Step 10: Post-processing EDA...
+2026-06-24 10:05:30,691 | INFO | Post-processing EDA saved: reports/eda_processed.png
+2026-06-24 10:05:30,755 | INFO | ======================================================================
+2026-06-24 10:05:30,757 | INFO | PIPELINE COMPLETE
+2026-06-24 10:05:30,759 | INFO |   Features selected: ['Glucose', 'Insulin', 'BMI_Age_Risk', 'BMI', 'High_Glucose_Flag', 'Glucose_Insulin_Ratio', 'Age', 'Pregnancies']
+2026-06-24 10:05:30,762 | INFO |   Train size: 614 | Val: 77 | Test: 77
+2026-06-24 10:05:30,765 | INFO | ======================================================================
+2026-06-24 10:25:54,839 | INFO | RobustScaler applied (Logistic Regression pipeline only).
+2026-06-24 10:25:55,391 | INFO | ======================================================================
+2026-06-24 10:25:55,393 | INFO | PIMA DIABETES PREPROCESSING PIPELINE — START
+2026-06-24 10:25:55,397 | INFO | ======================================================================
+2026-06-24 10:25:55,401 | INFO | Loading data from: data/raw/diabetes.csv
+2026-06-24 10:25:55,468 | INFO | Data loaded. Shape: (768, 9)
+2026-06-24 10:25:55,489 | INFO | Class distribution:
+Outcome
+0    500
+1    268
+Name: count, dtype: int64
+2026-06-24 10:25:55,493 | INFO | Class balance: 34.9% diabetic
+2026-06-24 10:25:55,495 | INFO | data info:
+df.info
+2026-06-24 10:25:59,677 | INFO | EDA plot saved: reports/eda_raw.png
+2026-06-24 10:25:59,679 | INFO | Step 3: Replacing clinical zeros...
+2026-06-24 10:25:59,686 | INFO |   Glucose: 5 zeros → NaN (0.7% of column)
+2026-06-24 10:25:59,689 | INFO |   BloodPressure: 35 zeros → NaN (4.6% of column)
+2026-06-24 10:25:59,696 | INFO |   SkinThickness: 227 zeros → NaN (29.6% of column)
+2026-06-24 10:25:59,700 | INFO |   Insulin: 374 zeros → NaN (48.7% of column)
+2026-06-24 10:25:59,705 | INFO |   BMI: 11 zeros → NaN (1.4% of column)
+2026-06-24 10:25:59,714 | INFO | Step 4: KNN imputation (pre-split, justified by 49% Insulin missingness)...
+2026-06-24 10:25:59,854 | INFO | KNN imputer fitted. Missing values remaining: 0
+2026-06-24 10:25:59,856 | INFO | Step 5: Winsorizing outliers...
+2026-06-24 10:25:59,907 | INFO |   Pregnancies: 4 values capped at [-6.50, 13.50]
+2026-06-24 10:25:59,926 | INFO |   BloodPressure: 14 values capped at [40.00, 104.00]
+2026-06-24 10:25:59,935 | INFO |   SkinThickness: 6 values capped at [5.00, 53.00]
+2026-06-24 10:25:59,945 | INFO |   Insulin: 33 values capped at [-65.00, 343.00]
+2026-06-24 10:25:59,956 | INFO |   BMI: 8 values capped at [13.85, 50.25]
+2026-06-24 10:25:59,965 | INFO |   DiabetesPedigreeFunction: 29 values capped at [-0.33, 1.20]
+2026-06-24 10:25:59,976 | INFO |   Age: 9 values capped at [-1.50, 66.50]
+2026-06-24 10:25:59,979 | INFO | Step 6: Engineering domain features...
+2026-06-24 10:25:59,993 | INFO | Features engineered. New shape: (768, 11)
+2026-06-24 10:25:59,998 | INFO | Step 7: Stratified 80/10/10 split...
+2026-06-24 10:26:00,059 | INFO | Split complete:
+2026-06-24 10:26:00,062 | INFO |   Train:      (614, 11) | Diabetic: 34.9%
+2026-06-24 10:26:00,065 | INFO |   Validation: (77, 11)  | Diabetic: 35.1%
+2026-06-24 10:26:00,073 | INFO |   Test:       (77, 11)  | Diabetic: 35.1%
+2026-06-24 10:26:00,075 | INFO | Step 8: Mutual information feature selection...
+2026-06-24 10:26:00,332 | INFO | Mutual Information scores (training data):
+2026-06-24 10:26:00,337 | INFO |   Glucose                        0.1302
+2026-06-24 10:26:00,341 | INFO |   Insulin                        0.1164
+2026-06-24 10:26:00,344 | INFO |   BMI_Age_Risk                   0.1031
+2026-06-24 10:26:00,347 | INFO |   BMI                            0.0949
+2026-06-24 10:26:00,349 | INFO |   High_Glucose_Flag              0.0709
+2026-06-24 10:26:00,358 | INFO |   Glucose_Insulin_Ratio          0.0621
+2026-06-24 10:26:00,361 | INFO |   Age                            0.0621
+2026-06-24 10:26:00,365 | INFO |   Pregnancies                    0.0285
+2026-06-24 10:26:00,367 | INFO |   SkinThickness                  0.0183
+2026-06-24 10:26:00,370 | INFO |   DiabetesPedigreeFunction       0.0161
+2026-06-24 10:26:00,374 | INFO |   BloodPressure                  0.0000
+2026-06-24 10:26:00,378 | INFO | Selected 8 features: ['Glucose', 'Insulin', 'BMI_Age_Risk', 'BMI', 'High_Glucose_Flag', 'Glucose_Insulin_Ratio', 'Age', 'Pregnancies']
+2026-06-24 10:26:01,470 | INFO | Feature selection plot saved: reports/feature_selection_mi.png
+2026-06-24 10:26:01,478 | INFO | Step 9: RobustScaler for Logistic Regression pipeline...
+2026-06-24 10:26:01,540 | INFO | RobustScaler applied (Logistic Regression pipeline only).
+2026-06-24 10:26:01,549 | INFO | Step 9: Decision Tree pipeline — scaling skipped (mathematically irrelevant for trees).
+2026-06-24 10:26:01,558 | INFO | Step 10: Post-processing EDA...
+2026-06-24 10:26:04,532 | INFO | Post-processing EDA saved: reports/eda_processed.png
+2026-06-24 10:26:04,587 | INFO | ======================================================================
+2026-06-24 10:26:04,589 | INFO | PIPELINE COMPLETE
+2026-06-24 10:26:04,591 | INFO |   Features selected: ['Glucose', 'Insulin', 'BMI_Age_Risk', 'BMI', 'High_Glucose_Flag', 'Glucose_Insulin_Ratio', 'Age', 'Pregnancies']
+2026-06-24 10:26:04,593 | INFO |   Train size: 614 | Val: 77 | Test: 77
+2026-06-24 10:26:04,595 | INFO | ======================================================================
+2026-06-24 10:26:28,054 | INFO | RobustScaler applied (Logistic Regression pipeline only).
+2026-06-24 10:26:28,362 | INFO | ======================================================================
+2026-06-24 10:26:28,365 | INFO | PIMA DIABETES PREPROCESSING PIPELINE — START
+2026-06-24 10:26:28,369 | INFO | ======================================================================
+2026-06-24 10:26:28,371 | INFO | Loading data from: data/raw/diabetes.csv
+2026-06-24 10:26:28,387 | INFO | Data loaded. Shape: (768, 9)
+2026-06-24 10:26:28,392 | INFO | Class distribution:
+Outcome
+0    500
+1    268
+Name: count, dtype: int64
+2026-06-24 10:26:28,395 | INFO | Class balance: 34.9% diabetic
+2026-06-24 10:26:28,411 | INFO | data info:
+<bound method DataFrame.info of      Pregnancies  Glucose  BloodPressure  SkinThickness  Insulin   BMI  \
+0              6      148             72             35        0  33.6   
+1              1       85             66             29        0  26.6   
+2              8      183             64              0        0  23.3   
+3              1       89             66             23       94  28.1   
+4              0      137             40             35      168  43.1   
+..           ...      ...            ...            ...      ...   ...   
+763           10      101             76             48      180  32.9   
+764            2      122             70             27        0  36.8   
+765            5      121             72             23      112  26.2   
+766            1      126             60              0        0  30.1   
+767            1       93             70             31        0  30.4   
+
+     DiabetesPedigreeFunction  Age  Outcome  
+0                       0.627   50        1  
+1                       0.351   31        0  
+2                       0.672   32        1  
+3                       0.167   21        0  
+4                       2.288   33        1  
+..                        ...  ...      ...  
+763                     0.171   63        0  
+764                     0.340   27        0  
+765                     0.245   30        0  
+766                     0.349   47        1  
+767                     0.315   23        0  
+
+[768 rows x 9 columns]>
+2026-06-24 10:26:36,536 | INFO | EDA plot saved: reports/eda_raw.png
+2026-06-24 10:26:36,539 | INFO | Step 3: Replacing clinical zeros...
+2026-06-24 10:26:36,549 | INFO |   Glucose: 5 zeros → NaN (0.7% of column)
+2026-06-24 10:26:36,554 | INFO |   BloodPressure: 35 zeros → NaN (4.6% of column)
+2026-06-24 10:26:36,560 | INFO |   SkinThickness: 227 zeros → NaN (29.6% of column)
+2026-06-24 10:26:36,567 | INFO |   Insulin: 374 zeros → NaN (48.7% of column)
+2026-06-24 10:26:36,572 | INFO |   BMI: 11 zeros → NaN (1.4% of column)
+2026-06-24 10:26:36,584 | INFO | Step 4: KNN imputation (pre-split, justified by 49% Insulin missingness)...
+2026-06-24 10:26:36,685 | INFO | KNN imputer fitted. Missing values remaining: 0
+2026-06-24 10:26:36,686 | INFO | Step 5: Winsorizing outliers...
+2026-06-24 10:26:36,728 | INFO |   Pregnancies: 4 values capped at [-6.50, 13.50]
+2026-06-24 10:26:36,742 | INFO |   BloodPressure: 14 values capped at [40.00, 104.00]
+2026-06-24 10:26:36,754 | INFO |   SkinThickness: 6 values capped at [5.00, 53.00]
+2026-06-24 10:26:36,767 | INFO |   Insulin: 33 values capped at [-65.00, 343.00]
+2026-06-24 10:26:36,777 | INFO |   BMI: 8 values capped at [13.85, 50.25]
+2026-06-24 10:26:36,788 | INFO |   DiabetesPedigreeFunction: 29 values capped at [-0.33, 1.20]
+2026-06-24 10:26:36,802 | INFO |   Age: 9 values capped at [-1.50, 66.50]
+2026-06-24 10:26:36,805 | INFO | Step 6: Engineering domain features...
+2026-06-24 10:26:36,819 | INFO | Features engineered. New shape: (768, 11)
+2026-06-24 10:26:36,822 | INFO | Step 7: Stratified 80/10/10 split...
+2026-06-24 10:26:36,854 | INFO | Split complete:
+2026-06-24 10:26:36,859 | INFO |   Train:      (614, 11) | Diabetic: 34.9%
+2026-06-24 10:26:36,861 | INFO |   Validation: (77, 11)  | Diabetic: 35.1%
+2026-06-24 10:26:36,866 | INFO |   Test:       (77, 11)  | Diabetic: 35.1%
+2026-06-24 10:26:36,869 | INFO | Step 8: Mutual information feature selection...
+2026-06-24 10:26:36,999 | INFO | Mutual Information scores (training data):
+2026-06-24 10:26:37,001 | INFO |   Glucose                        0.1302
+2026-06-24 10:26:37,002 | INFO |   Insulin                        0.1164
+2026-06-24 10:26:37,004 | INFO |   BMI_Age_Risk                   0.1031
+2026-06-24 10:26:37,006 | INFO |   BMI                            0.0949
+2026-06-24 10:26:37,011 | INFO |   High_Glucose_Flag              0.0709
+2026-06-24 10:26:37,013 | INFO |   Glucose_Insulin_Ratio          0.0621
+2026-06-24 10:26:37,016 | INFO |   Age                            0.0621
+2026-06-24 10:26:37,018 | INFO |   Pregnancies                    0.0285
+2026-06-24 10:26:37,020 | INFO |   SkinThickness                  0.0183
+2026-06-24 10:26:37,023 | INFO |   DiabetesPedigreeFunction       0.0161
+2026-06-24 10:26:37,027 | INFO |   BloodPressure                  0.0000
+2026-06-24 10:26:37,029 | INFO | Selected 8 features: ['Glucose', 'Insulin', 'BMI_Age_Risk', 'BMI', 'High_Glucose_Flag', 'Glucose_Insulin_Ratio', 'Age', 'Pregnancies']
+2026-06-24 10:26:38,027 | INFO | Feature selection plot saved: reports/feature_selection_mi.png
+2026-06-24 10:26:38,034 | INFO | Step 9: RobustScaler for Logistic Regression pipeline...
+2026-06-24 10:26:38,061 | INFO | RobustScaler applied (Logistic Regression pipeline only).
+2026-06-24 10:26:38,066 | INFO | Step 9: Decision Tree pipeline — scaling skipped (mathematically irrelevant for trees).
+2026-06-24 10:26:38,069 | INFO | Step 10: Post-processing EDA...
+2026-06-24 10:26:40,342 | INFO | Post-processing EDA saved: reports/eda_processed.png
+2026-06-24 10:26:40,411 | INFO | ======================================================================
+2026-06-24 10:26:40,413 | INFO | PIPELINE COMPLETE
+2026-06-24 10:26:40,417 | INFO |   Features selected: ['Glucose', 'Insulin', 'BMI_Age_Risk', 'BMI', 'High_Glucose_Flag', 'Glucose_Insulin_Ratio', 'Age', 'Pregnancies']
+2026-06-24 10:26:40,419 | INFO |   Train size: 614 | Val: 77 | Test: 77
+2026-06-24 10:26:40,421 | INFO | ======================================================================
